@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verificación de Seguridad</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.container{
+    width:400px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.logo{
+    text-align:center;
+    color:#0066cc;
+    font-size:28px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+h2{
+    text-align:center;
+    color:#333;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0066cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#004fa3;
+}
+
+#resultado{
+    display:none;
+    margin-top:20px;
+    padding:15px;
+    background:#fff4d6;
+    border-left:5px solid #ff9800;
+    border-radius:5px;
+}
+
+.alerta{
+    color:#d32f2f;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">SecureMail</div>
+
+<h2>Verificación de Cuenta</h2>
+
+<p>
+Hemos detectado actividad sospechosa en su cuenta.
+Por motivos de seguridad, confirme sus datos.
+</p>
+
+<form id="formulario">
+
+<input
+type="email"
+placeholder="Correo electrónico"
+required>
+
+<input
+type="password"
+placeholder="Contraseña"
+required>
+
+<button type="submit">
+Verificar cuenta
+</button>
+
+</form>
+
+<div id="resultado">
+
+<p class="alerta">
+⚠ Esta era una simulación académica de phishing.
+</p>
+
+<p>
+Acabas de proporcionar tus credenciales en una página falsa.
+</p>
+
+<p>
+Antes de introducir tus datos personales debes:
+</p>
+
+<ul>
+<li>Verificar el remitente.</li>
+<li>Comprobar la dirección web.</li>
+<li>No confiar en mensajes urgentes.</li>
+<li>Utilizar autenticación de doble factor.</li>
+</ul>
+
+<p>
+El objetivo de esta práctica es demostrar cómo la ingeniería social puede engañar a los usuarios.
+</p>
+
+</div>
+
+</div>
+
+<script>
+document.getElementById('formulario').addEventListener('submit', function(e){
+    e.preventDefault();
+
+    document.getElementById('formulario').style.display = 'none';
+    document.getElementById('resultado').style.display = 'block';
+});
+</script>
+
+</body>
+</html>
